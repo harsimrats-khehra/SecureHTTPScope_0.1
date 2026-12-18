@@ -1,0 +1,40 @@
+.venv/
+__pycache__/
+*.py[cod]
+models/*.pkl
+data/processed/
+reports/
+.env
+*.pcap
+*.pcapng
+.pytest_cache/
+.DS_Store
+
+*_key*.pem
+data/uploads/
+data/history/
+models/*.joblib
+!samples/*.pcapng
+
+# Android / Gradle
+.gradle/
+**/build/
+local.properties
+.idea/
+*.iml
+*.apk
+*.aab
+
+# Environment and signing secrets
+.env.*
+!.env.example
+*.jks
+*.keystore
+
+# Python generated files
+.coverage
+htmlcov/
+
+# Locally captured certificate artifacts
+/captured_certificate.der
+/captured_certificate_hex.txt
